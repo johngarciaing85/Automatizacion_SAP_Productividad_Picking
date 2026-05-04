@@ -1,0 +1,24 @@
+pandas==2.1.4
+openpyxl==3.1.2
+```
+
+Solo dos librerías porque:
+- `pandas` → procesa el Excel
+- `openpyxl` → lee y escribe archivos `.xlsx`
+
+Todo lo demás (`subprocess`, `logging`, `shutil`, `pathlib`) ya viene incluido en Python — se llaman **librerías estándar**, no hay que instalarlas.
+
+---
+
+## Resumen de lo que construimos:
+```
+sap_picking/
+│
+├── config.py          ← configuración central        ✅
+├── sap_extractor.vbs  ← habla con SAP                ✅
+├── procesador.py      ← transforma los datos         ✅
+├── main.py            ← coordina todo                ✅
+├── requirements.txt   ← lista de librerías           ✅
+├── logs/              ← logs diarios automáticos     ✅
+├── descargas_sap/     ← Excel crudo temporal         ✅
+└── reportes/          ← reporte final procesado      ✅

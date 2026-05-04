@@ -1,0 +1,94 @@
+08:27:54  INFO      =======================================================
+08:27:54  INFO      AUTOMATIZACIÓN PICKING — INICIO
+08:27:54  INFO      Fecha : 06/04/2026 08:27:54
+08:27:54  INFO      =======================================================
+08:27:54  INFO      PASO 1: Extrayendo datos de SAP (LT23)...
+08:27:54  INFO        VBS     : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\sap_extractor.vbs
+08:27:54  INFO        Destino : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:28:12  INFO        [SAP] Fecha      : 20260406
+08:28:12  INFO        [SAP] Guardando  : Z:\An lisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:28:12  INFO        [SAP] Abriendo SAP Logon...
+08:28:12  INFO        [SAP] Esperando scripting engine... intento 1
+08:28:12  INFO        [SAP] Esperando scripting engine... intento 2
+08:28:12  INFO        [SAP] Esperando scripting engine... intento 3
+08:28:12  INFO        [SAP] Esperando scripting engine... intento 4
+08:28:12  INFO        [SAP] Esperando scripting engine... intento 5
+08:28:12  INFO        [ERROR] No se pudo conectar al SAP GUI Scripting Engine.
+08:28:13  ERROR     FALLO en extracción SAP: sap_extractor.vbs terminó con error (exit code 1)
+08:28:13  ERROR     Proceso abortado.
+08:32:47  INFO      =======================================================
+08:32:47  INFO      AUTOMATIZACIÓN PICKING — INICIO
+08:32:47  INFO      Fecha : 06/04/2026 08:32:47
+08:32:47  INFO      =======================================================
+08:32:47  INFO      PASO 1: Extrayendo datos de SAP (LT23)...
+08:32:47  INFO        VBS     : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\sap_extractor.vbs
+08:32:47  INFO        Destino : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:34:04  INFO        [SAP] Fecha      : 20260406
+08:34:04  INFO        [SAP] Guardando  : Z:\An lisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:34:04  INFO        [SAP] Abriendo SAP Logon...
+08:34:04  INFO        [SAP] Esperando scripting engine... intento 1
+08:34:04  INFO        [SAP] Esperando scripting engine... intento 2
+08:34:04  INFO        [SAP] Conectando a PRD...
+08:34:04  INFO        [SAP] Verificando sesion...
+08:34:04  INFO        [SAP] Iniciando sesion como JESPINOSAP...
+08:34:04  INFO        [SAP] Login OK
+08:34:04  INFO        [SAP] Navegando a LT23...
+08:34:04  INFO        [SAP] Configurando columnas...
+08:34:04  INFO        [SAP] Estableciendo fecha: 20260406
+08:34:04  INFO        [SAP] Ejecutando reporte...
+08:34:04  INFO        [SAP] Seleccionando campos...
+08:34:04  INFO        [SAP] Exportando...
+08:34:04  INFO        [SAP] Archivo guardado OK: Z:\An lisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:34:04  INFO        Descarga completada ✓
+08:34:09  INFO      PASO 2: Procesando datos...
+08:34:12  INFO        Registros : 0
+08:34:12  INFO        Usuarios  : 0
+08:34:12  INFO        Días      : 0
+08:34:12  INFO      PASO 3: Pegando datos en Excel maestro...
+08:34:13  INFO        Datos agregados en: Productividad_Picking.xlsx ✓
+08:34:13  INFO      =======================================================
+08:34:13  INFO      PROCESO COMPLETADO ✓
+08:34:13  INFO        Excel maestro : Z:\Análisis ingreso de lineas por semana\KPIS Operatividad\Productividad_Picking.xlsx
+08:34:13  INFO      =======================================================
+08:40:52  INFO      =======================================================
+08:40:52  INFO      AUTOMATIZACIÓN PICKING — INICIO
+08:40:52  INFO      Fecha : 06/04/2026 08:40:52
+08:40:52  INFO      =======================================================
+08:40:52  INFO      PASO 1: Extrayendo datos de SAP (LT23)...
+08:40:52  INFO        VBS     : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\sap_extractor.vbs
+08:40:52  INFO        Destino : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:41:30  INFO      =======================================================
+08:41:30  INFO      AUTOMATIZACIÓN PICKING — INICIO
+08:41:30  INFO      Fecha : 06/04/2026 08:41:30
+08:41:30  INFO      =======================================================
+08:41:30  INFO      PASO 1: Extrayendo datos de SAP (LT23)...
+08:41:30  INFO        VBS     : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\sap_extractor.vbs
+08:41:30  INFO        Destino : Z:\Análisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:43:05  INFO        [SAP] Fecha      : 20260406
+08:43:05  INFO        [SAP] Guardando  : Z:\An lisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:43:05  INFO        [SAP] Abriendo SAP Logon...
+08:43:05  INFO        [SAP] Esperando scripting engine... intento 1
+08:43:05  INFO        [SAP] Esperando scripting engine... intento 2
+08:43:05  INFO        [SAP] Esperando scripting engine... intento 3
+08:43:05  INFO        [SAP] Conectando a PRD...
+08:43:05  INFO        [SAP] Verificando sesion...
+08:43:05  INFO        [SAP] Iniciando sesion como JESPINOSAP...
+08:43:05  INFO        [SAP] Login OK
+08:43:05  INFO        [SAP] Navegando a LT23...
+08:43:05  INFO        [SAP] Configurando columnas...
+08:43:05  INFO        [SAP] Estableciendo fecha: 20260406
+08:43:05  INFO        [SAP] Ejecutando reporte...
+08:43:05  INFO        [SAP] Seleccionando campos...
+08:43:05  INFO        [SAP] Exportando...
+08:43:05  INFO        [SAP] Archivo guardado OK: Z:\An lisis ingreso de lineas por semana\Desarrollo\AutomatizacionSAP_Productividad\descargas_sap\sap_crudo_20260406.xlsx
+08:43:05  INFO        Descarga completada ✓
+08:43:09  INFO      PASO 2: Procesando datos...
+08:43:10  INFO        Registros : 13
+08:43:10  INFO        Usuarios  : 2
+08:43:10  INFO        Días      : 1
+08:43:10  INFO      PASO 3: Pegando datos en Excel maestro...
+08:43:10  INFO        Datos agregados en: Productividad_Picking.xlsx ✓
+08:43:10  INFO      =======================================================
+08:43:10  INFO      PROCESO COMPLETADO ✓
+08:43:10  INFO        Excel maestro : Z:\Análisis ingreso de lineas por semana\KPIS Operatividad\Productividad_Picking.xlsx
+08:43:10  INFO      =======================================================
